@@ -4,7 +4,7 @@
       "url": "https://dnd.su",
       "displayName": "DNDSU",
       "icon": "apple",
-      "hideOnMobile": true,
+      "hideOnMobile": false,
       "addRibbonIcon": true,
       "openInCenter": false,
       "zoomLevel": 1,
